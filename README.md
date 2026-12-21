@@ -1,3 +1,5 @@
+![AI Community Intelligence](community-intelligence.png.png)
+*Product concept visual. Dashboard metrics are illustrative.*
 # AI Community Intelligence
 
 **From fragmented conversations to actionable intelligence.**
