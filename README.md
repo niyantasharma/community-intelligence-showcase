@@ -1,10 +1,12 @@
 ![AI Community Intelligence](community-intelligence.png.png)
 *Product concept visual. Dashboard metrics are illustrative.*
-# AI Community Intelligence
+# AI Community Intelligence | Customer Feedback & Product Insights
 
 **From fragmented conversations to actionable intelligence.**
 
-An independent AI product developed by Niyanta Sharma.
+An independent AI product developed by Niyanta Sharma (安雅), AI Product Builder & Operations Director. The interactive MVP demonstrates how product and customer teams can uncover recurring feedback, identify emerging issues and prioritise opportunities across community channels using synthetic data.
+
+[Explore the interactive demo](https://community-intelligence-agent.lovable.app/) · [Read the product case study](https://niyantasharma.com/ai-community-intelligence/)
 
 ---
 
@@ -90,7 +92,7 @@ Evidence before assumptions. Clarity before complexity.
 
 **Niyanta Sharma**
 
-Brand Strategist · International Business Operator · AI Product Developer
+AI Product Builder & Operations Director · Brand Strategy · International Operations
 
 [Personal Website](https://niyantasharma.com) · [LinkedIn](https://www.linkedin.com/in/niyanta-sharma-42108493/)
 
